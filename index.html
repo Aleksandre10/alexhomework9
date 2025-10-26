@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>sign-up Trivo</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="trivo_photo">
+        <img
+          src="./images/left_side_trivo_photo.png"
+          alt="left_side_trivo_photo"
+        />
+      </div>
+      <div class="input_side">
+        <div class="heading">
+          <img src="./images/trivo_logo.svg" alt="trivo_logo" />
+          <h1>Create an Account</h1>
+        </div>
+        <div>
+          <p>Became trivo member ,you’ll get exlusive treatment from trivo</p>
+        </div>
+        <div class="box_input">
+          <label for="full_name">Full Name </label>
+          <input
+            type="text"
+            id="full_name"
+            name="full_name"
+            placeholder="Enter your full name"
+          />
+          <label for="email">Email <span class="required_mark">*</span></label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter email"
+            required
+          />
+          <div class="password_eye">
+            <img
+              class="eye_icon"
+              src="./images/akar-icons_eye-closed.svg"
+              alt="eye_icon"
+            />
+            <label for="password"
+              >Password <span class="required_mark">*</span></label
+            >
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Create a password"
+              required
+            />
+          </div>
+        </div>
+
+        <button class="create_account">Create an Account</button>
+        <button class="google">
+          <img src="./images/google_icon.svg" alt="" />Sign Up With Google
+        </button>
+
+        <h2>
+          Already have an account?
+          <span class="link">log in </span>
+        </h2>
+      </div>
+    </div>
+  </body>
+</html>
